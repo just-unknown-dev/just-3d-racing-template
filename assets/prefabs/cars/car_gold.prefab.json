@@ -1,0 +1,354 @@
+{
+  "formatVersion": 1,
+  "name": "Gold",
+  "sceneFormat": 11,
+  "entities": [
+    {
+      "id": "car",
+      "name": "Gold",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "ModelComponent",
+          "fields": {
+            "model": "assets/models/cars/car_gold.glb",
+            "materials": {},
+            "castShadows": true,
+            "visible": true,
+            "layer": "world",
+            "shadowOnly": false
+          }
+        },
+        {
+          "type": "Collider3DComponent",
+          "fields": {
+            "shape": "box",
+            "size": {
+              "x": 1.9,
+              "y": 0.93,
+              "z": 4.18
+            },
+            "radius": 0.5,
+            "height": 2.0,
+            "model": "",
+            "meshName": "",
+            "heights": [],
+            "heightFieldSize": 0,
+            "cellSize": 1.0,
+            "offset": {
+              "x": 0.0,
+              "y": -0.855,
+              "z": -0.018999999999999906
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RigidBody3DComponent",
+          "fields": {
+            "bodyType": "dynamic",
+            "mass": 1000.0,
+            "layer": 0,
+            "isSensor": false,
+            "friction": 0.35,
+            "restitution": 0.1,
+            "gravityScale": 1.0,
+            "linearDamping": 0.02,
+            "angularDamping": 0.3,
+            "continuousCollision": true,
+            "canSleep": false,
+            "lockRotation": false,
+            "initialVelocity": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "initialAngularVelocity": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          }
+        },
+        {
+          "type": "WheeledVehicle3DComponent",
+          "fields": {
+            "up": {
+              "x": 0.0,
+              "y": -1.0,
+              "z": 0.0
+            },
+            "forward": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -1.0
+            },
+            "frontWheel": {
+              "x": 0.82,
+              "y": -0.43000000000000005,
+              "z": -1.35
+            },
+            "rearWheel": {
+              "x": 0.82,
+              "y": -0.43000000000000005,
+              "z": 1.3
+            },
+            "frontWheelRadius": 0.34,
+            "rearWheelRadius": 0.34,
+            "wheelWidth": 0.26,
+            "maxSteerAngle": 0.5,
+            "suspensionMinLength": 0.02,
+            "suspensionMaxLength": 0.16499999999999998,
+            "suspensionFrequency": 3.0,
+            "suspensionDamping": 0.75,
+            "antiRollStiffness": 6000.0,
+            "frontGrip": 1.45,
+            "rearGrip": 1.6,
+            "traction": 1.5,
+            "drive": "rear",
+            "engineTorque": 640.0,
+            "engineMinRpm": 1000.0,
+            "engineMaxRpm": 7000.0,
+            "gearRatios": "2.9, 2.0, 1.5, 1.15, 0.92, 0.76",
+            "reverseGearRatio": -2.9,
+            "shiftUpRpm": 5600.0,
+            "shiftDownRpm": 2600.0,
+            "differentialRatio": 3.7,
+            "maxBrakeTorque": 1600.0,
+            "maxHandBrakeTorque": 3000.0,
+            "centerOfMassOffset": {
+              "x": 0.0,
+              "y": 0.4322971243433097,
+              "z": 0.0
+            },
+            "maxPitchRollAngle": 3.141592653589793
+          }
+        },
+        {
+          "type": "RaceCar3DComponent",
+          "fields": {
+            "driver": "ai",
+            "player": 0,
+            "skill": 0.8,
+            "grid": -1,
+            "carId": "car_gold",
+            "displayName": "Gold",
+            "topSpeed": 52.0,
+            "cornerGrip": 11.554164527130467,
+            "boostForce": 9500.0,
+            "durability": 1.0,
+            "usesItems": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "wheel_fl",
+      "name": "Wheel FL",
+      "parent": "car",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.82,
+              "y": -0.34,
+              "z": -1.35
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "VehicleWheel3DComponent",
+          "fields": {
+            "vehicle": null,
+            "wheel": 0
+          }
+        },
+        {
+          "type": "ModelComponent",
+          "fields": {
+            "model": "assets/models/cars/wheel.glb",
+            "materials": {},
+            "castShadows": true,
+            "visible": true,
+            "layer": "world",
+            "shadowOnly": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "wheel_fr",
+      "name": "Wheel FR",
+      "parent": "car",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": -0.82,
+              "y": -0.34,
+              "z": -1.35
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "VehicleWheel3DComponent",
+          "fields": {
+            "vehicle": null,
+            "wheel": 1
+          }
+        },
+        {
+          "type": "ModelComponent",
+          "fields": {
+            "model": "assets/models/cars/wheel.glb",
+            "materials": {},
+            "castShadows": true,
+            "visible": true,
+            "layer": "world",
+            "shadowOnly": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "wheel_rl",
+      "name": "Wheel RL",
+      "parent": "car",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.82,
+              "y": -0.34,
+              "z": 1.3
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "VehicleWheel3DComponent",
+          "fields": {
+            "vehicle": null,
+            "wheel": 2
+          }
+        },
+        {
+          "type": "ModelComponent",
+          "fields": {
+            "model": "assets/models/cars/wheel.glb",
+            "materials": {},
+            "castShadows": true,
+            "visible": true,
+            "layer": "world",
+            "shadowOnly": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "wheel_rr",
+      "name": "Wheel RR",
+      "parent": "car",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": -0.82,
+              "y": -0.34,
+              "z": 1.3
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "VehicleWheel3DComponent",
+          "fields": {
+            "vehicle": null,
+            "wheel": 3
+          }
+        },
+        {
+          "type": "ModelComponent",
+          "fields": {
+            "model": "assets/models/cars/wheel.glb",
+            "materials": {},
+            "castShadows": true,
+            "visible": true,
+            "layer": "world",
+            "shadowOnly": false
+          }
+        }
+      ]
+    }
+  ]
+}

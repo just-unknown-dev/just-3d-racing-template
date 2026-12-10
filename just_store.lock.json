@@ -1,0 +1,30 @@
+{
+  "generator": "just_asset_store 0.4.0",
+  "items": {
+    "just_asset_store": {
+      "category": "core",
+      "kind": "editor-extension",
+      "origin": "linked",
+      "path": "../../JustGameEngine/just_game_engine_workspace/packages/just_asset_store",
+      "system": true,
+      "version": "0.4.0"
+    },
+    "just_game_engine_editor": {
+      "category": "core",
+      "kind": "editor-extension",
+      "origin": "linked",
+      "path": "../../JustGameEngine/just_game_engine_workspace/packages/just_game_engine_editor",
+      "system": true,
+      "version": "0.2.0"
+    },
+    "just_racing_kit": {
+      "category": "kits",
+      "kind": "kit",
+      "origin": "linked",
+      "path": "../../JustGameEngine/just_game_engine_workspace/plugins/just_racing_kit",
+      "version": "0.1.0-beta.1"
+    }
+  },
+  "schema": 1,
+  "sources": []
+}

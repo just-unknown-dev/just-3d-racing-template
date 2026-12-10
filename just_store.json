@@ -1,0 +1,14 @@
+{
+  "category": "templates",
+  "dependencies": {
+    "just_racing_kit": "^0.1.0-beta.1"
+  },
+  "id": "just_3d_racing_template",
+  "kind": "template",
+  "name": "3D Racing Game",
+  "requires": {
+    "just_game_engine": "^2.1.0"
+  },
+  "schema": 1,
+  "version": "0.1.0"
+}

@@ -1,0 +1,544 @@
+{
+  "format": "just_inputs",
+  "version": 3,
+  "name": "racing",
+  "settings": {
+    "pressPoint": 0.5,
+    "releaseRatio": 0.75,
+    "holdTime": 0.4,
+    "tapTime": 0.2,
+    "slowTapTime": 0.5,
+    "multiTapDelay": 0.75,
+    "stickDeadzoneMin": 0.125,
+    "stickDeadzoneMax": 0.925,
+    "axisDeadzoneMin": 0.08,
+    "axisDeadzoneMax": 0.95
+  },
+  "schemes": [
+    {
+      "name": "Keyboard & Mouse",
+      "group": "KeyboardMouse",
+      "devices": [
+        {
+          "layout": "Keyboard"
+        },
+        {
+          "layout": "Mouse",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Gamepad",
+      "group": "Gamepad",
+      "devices": [
+        {
+          "layout": "Gamepad"
+        }
+      ]
+    },
+    {
+      "name": "Touch",
+      "group": "Touch",
+      "devices": [
+        {
+          "layout": "OnScreen"
+        },
+        {
+          "layout": "Touchscreen",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "onScreen": [
+    {
+      "id": "left",
+      "kind": "button",
+      "anchor": [
+        -0.88,
+        0.62
+      ],
+      "size": 0.2,
+      "label": "\u00e2\u2014\u20ac"
+    },
+    {
+      "id": "right",
+      "kind": "button",
+      "anchor": [
+        -0.6,
+        0.62
+      ],
+      "size": 0.2,
+      "label": "\u00e2\u2013\u00b6"
+    },
+    {
+      "id": "gas",
+      "kind": "button",
+      "anchor": [
+        0.86,
+        0.55
+      ],
+      "size": 0.22,
+      "label": "GAS"
+    },
+    {
+      "id": "brake",
+      "kind": "button",
+      "anchor": [
+        0.6,
+        0.7
+      ],
+      "size": 0.16,
+      "label": "BRAKE"
+    },
+    {
+      "id": "drift",
+      "kind": "button",
+      "anchor": [
+        0.6,
+        0.28
+      ],
+      "size": 0.14,
+      "label": "DRIFT"
+    },
+    {
+      "id": "reset",
+      "kind": "button",
+      "anchor": [
+        -0.14,
+        -0.88
+      ],
+      "size": 0.1,
+      "label": "RESET"
+    },
+    {
+      "id": "cam",
+      "kind": "button",
+      "anchor": [
+        0.14,
+        -0.88
+      ],
+      "size": 0.1,
+      "label": "CAM"
+    },
+    {
+      "id": "pause",
+      "kind": "button",
+      "anchor": [
+        0.0,
+        -0.88
+      ],
+      "size": 0.1,
+      "label": "II"
+    }
+  ],
+  "maps": [
+    {
+      "id": "m17",
+      "name": "driver",
+      "actions": [
+        {
+          "id": "a22",
+          "name": "accelerate",
+          "type": "axis",
+          "bindings": [
+            {
+              "id": "b18",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/w"
+            },
+            {
+              "id": "b19",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/rightTrigger"
+            },
+            {
+              "id": "b20",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/buttonSouth"
+            },
+            {
+              "id": "b21",
+              "groups": [
+                "Touch"
+              ],
+              "path": "<OnScreen>/gas"
+            },
+            {
+              "id": "b83",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/upArrow"
+            }
+          ]
+        },
+        {
+          "id": "a27",
+          "name": "brake",
+          "type": "axis",
+          "bindings": [
+            {
+              "id": "b23",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/s"
+            },
+            {
+              "id": "b24",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/leftTrigger"
+            },
+            {
+              "id": "b25",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/buttonWest"
+            },
+            {
+              "id": "b26",
+              "groups": [
+                "Touch"
+              ],
+              "path": "<OnScreen>/brake"
+            },
+            {
+              "id": "b84",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/downArrow"
+            }
+          ]
+        },
+        {
+          "id": "a38",
+          "name": "steer",
+          "type": "axis",
+          "bindings": [
+            {
+              "id": "b28",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "composite": "1DAxis",
+              "name": "Keys",
+              "params": {
+                "whichSideWins": "neither"
+              },
+              "parts": [
+                {
+                  "id": "b29",
+                  "part": "negative",
+                  "path": "<Keyboard>/a"
+                },
+                {
+                  "id": "b30",
+                  "part": "positive",
+                  "path": "<Keyboard>/d"
+                }
+              ]
+            },
+            {
+              "id": "b31",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/leftStick/x"
+            },
+            {
+              "id": "b32",
+              "groups": [
+                "Gamepad"
+              ],
+              "composite": "1DAxis",
+              "name": "D-Pad",
+              "params": {
+                "whichSideWins": "neither"
+              },
+              "parts": [
+                {
+                  "id": "b33",
+                  "part": "negative",
+                  "path": "<Gamepad>/dpad/left"
+                },
+                {
+                  "id": "b34",
+                  "part": "positive",
+                  "path": "<Gamepad>/dpad/right"
+                }
+              ]
+            },
+            {
+              "id": "b35",
+              "groups": [
+                "Touch"
+              ],
+              "composite": "1DAxis",
+              "name": "Touch",
+              "params": {
+                "whichSideWins": "neither"
+              },
+              "parts": [
+                {
+                  "id": "b36",
+                  "part": "negative",
+                  "path": "<OnScreen>/left"
+                },
+                {
+                  "id": "b37",
+                  "part": "positive",
+                  "path": "<OnScreen>/right"
+                }
+              ]
+            },
+            {
+              "id": "b85",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "composite": "1DAxis",
+              "name": "Arrows",
+              "params": {
+                "whichSideWins": "neither"
+              },
+              "parts": [
+                {
+                  "id": "b86",
+                  "part": "negative",
+                  "path": "<Keyboard>/leftArrow"
+                },
+                {
+                  "id": "b87",
+                  "part": "positive",
+                  "path": "<Keyboard>/rightArrow"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a43",
+          "name": "handbrake",
+          "type": "button",
+          "bindings": [
+            {
+              "id": "b39",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/space"
+            },
+            {
+              "id": "b40",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/buttonEast"
+            },
+            {
+              "id": "b41",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/rightShoulder"
+            },
+            {
+              "id": "b42",
+              "groups": [
+                "Touch"
+              ],
+              "path": "<OnScreen>/drift"
+            },
+            {
+              "id": "b88",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/rightCtrl"
+            }
+          ]
+        },
+        {
+          "id": "a53",
+          "name": "respawn",
+          "type": "button",
+          "bindings": [
+            {
+              "id": "b50",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/r"
+            },
+            {
+              "id": "b51",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/select"
+            },
+            {
+              "id": "b52",
+              "groups": [
+                "Touch"
+              ],
+              "path": "<OnScreen>/reset"
+            },
+            {
+              "id": "b89",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/backspace"
+            }
+          ]
+        },
+        {
+          "id": "a56",
+          "name": "lookBack",
+          "type": "button",
+          "bindings": [
+            {
+              "id": "b54",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/q"
+            },
+            {
+              "id": "b55",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/rightStickPress"
+            },
+            {
+              "id": "b90",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/delete"
+            }
+          ]
+        },
+        {
+          "id": "a60",
+          "name": "camera",
+          "type": "button",
+          "bindings": [
+            {
+              "id": "b57",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/c"
+            },
+            {
+              "id": "b58",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/leftStickPress"
+            },
+            {
+              "id": "b59",
+              "groups": [
+                "Touch"
+              ],
+              "path": "<OnScreen>/cam"
+            },
+            {
+              "id": "b91",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/end"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m81",
+      "name": "ui",
+      "actions": [
+        {
+          "id": "a5",
+          "name": "pause",
+          "type": "button",
+          "bindings": [
+            {
+              "id": "b1",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/escape"
+            },
+            {
+              "id": "b2",
+              "groups": [
+                "KeyboardMouse"
+              ],
+              "path": "<Keyboard>/p"
+            },
+            {
+              "id": "b3",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/start"
+            },
+            {
+              "id": "b4",
+              "groups": [
+                "Touch"
+              ],
+              "path": "<OnScreen>/pause"
+            }
+          ]
+        },
+        {
+          "id": "a7",
+          "name": "confirm",
+          "type": "button",
+          "bindings": [
+            {
+              "id": "b6",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/buttonSouth"
+            }
+          ]
+        },
+        {
+          "id": "a9",
+          "name": "back",
+          "type": "button",
+          "bindings": [
+            {
+              "id": "b8",
+              "groups": [
+                "Gamepad"
+              ],
+              "path": "<Gamepad>/buttonEast"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nextId": 92
+}

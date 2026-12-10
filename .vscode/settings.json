@@ -1,0 +1,21 @@
+{
+  // This folder holds ~35 Dart projects (app + packages/ + plugins/). Analyzing all
+  // of them loads Flutter once per project (~4 GB). Only analyze projects with open files.
+  "dart.onlyAnalyzeProjectsWithOpenFiles": true,
+  // Use the Flutter SDK the project pins ("flutter" in just.json), from
+  // `just sdk path`, so it follows `just upgrade`. Windows: the Dart extension
+  // runs a .bat only when its name ends in .bat; on macOS/Linux use "just".
+  // A user-level dart.flutterSdkPath is tried before this command, so it is
+  // cleared here (null = not set) for this workspace.
+  "dart.flutterSdkPath": null,
+  "dart.getFlutterSdkCommand": {
+    "executable": "just.bat",
+    "args": [
+      "sdk",
+      "path"
+    ]
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on"
+  }
+}
